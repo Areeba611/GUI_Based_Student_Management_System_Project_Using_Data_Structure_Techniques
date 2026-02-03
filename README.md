@@ -22,9 +22,9 @@ Display all stored student records
 
 Error handling and input validation
 
-🧠 Data Structure Concepts Used
+# 🧠 Data Structure Concepts Used
 
-Arrays / Linked Lists (for storing student records)
+ Multi Linked Lists (Singly for active students,doubly for waiting students, circularly for graduated students)
 
 Searching techniques
 
@@ -40,7 +40,7 @@ Qt Framework (Qt Widgets)
 
 Data Structures & Algorithms concepts
 
-🎯 Learning Objectives
+# 🎯 Learning Objectives
 
 Apply data structure concepts in a real-world application
 
