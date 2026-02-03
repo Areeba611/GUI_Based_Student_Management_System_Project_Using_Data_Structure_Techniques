@@ -72,6 +72,6 @@ Operations like add, search, update, and delete are performed
 
 Results are displayed instantly on the GUI
 
-# 🔖 Short GitHub Description (Optional)
+#  Description 
 
 A GUI-based Student Management System built with C++ and Qt, implementing core Data Structure techniques for efficient student record management.
